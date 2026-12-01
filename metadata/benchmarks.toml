@@ -78437,3 +78437,368 @@ split_protocol = "Low-Dimensional Survival Benchmark: 10 repeats of 3-fold cross
   [runs.scores]
   harrell_c = 0.7404445966084799
   uno_c = 0.7124912897745769
+
+# ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition (CMMHWR26): each team's best submission on
+# each task it entered, from the competition's results page, with PERO's production model, submitted after the
+# deadline. cer and wer are the character and word error rates, in percent; Task 1's are the means of those of French,
+# Latin and Spanish.
+
+[[runs]]
+run_id = "cmmhwr26_pero.cmmhwr26_task1"
+model_id = "cmmhwr26_pero"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 7.71
+  wer = 26.43
+
+[[runs]]
+run_id = "cmmhwr26_swedish_national_archives.cmmhwr26_task1"
+model_id = "cmmhwr26_swedish_national_archives"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 7.73
+  wer = 27.79
+
+[[runs]]
+run_id = "cmmhwr26_medusa.cmmhwr26_task1"
+model_id = "cmmhwr26_medusa"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 8.03
+  wer = 26.70
+
+[[runs]]
+run_id = "cmmhwr26_prhlt_ts.cmmhwr26_task1"
+model_id = "cmmhwr26_prhlt_ts"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 8.23
+  wer = 28.43
+
+[[runs]]
+run_id = "cmmhwr26_familysearch.cmmhwr26_task1"
+model_id = "cmmhwr26_familysearch"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 9.02
+  wer = 30.21
+
+[[runs]]
+run_id = "cmmhwr26_teamanannya.cmmhwr26_task1"
+model_id = "cmmhwr26_teamanannya"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 9.09
+  wer = 30.50
+
+[[runs]]
+run_id = "cmmhwr26_baseline.cmmhwr26_task1"
+model_id = "cmmhwr26_baseline"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 9.30
+  wer = 32.24
+
+[[runs]]
+run_id = "cmmhwr26_teodor_bors.cmmhwr26_task1"
+model_id = "cmmhwr26_teodor_bors"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 9.61
+  wer = 32.39
+
+[[runs]]
+run_id = "cmmhwr26_qianfan_ocr.cmmhwr26_task1"
+model_id = "cmmhwr26_qianfan_ocr"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 9.94
+  wer = 32.29
+
+[[runs]]
+run_id = "cmmhwr26_studium_ai.cmmhwr26_task1"
+model_id = "cmmhwr26_studium_ai"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 12.87
+  wer = 45.95
+
+[[runs]]
+run_id = "cmmhwr26_devansh_gupta.cmmhwr26_task1"
+model_id = "cmmhwr26_devansh_gupta"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 14.81
+  wer = 38.85
+
+[[runs]]
+run_id = "cmmhwr26_flame_cai.cmmhwr26_task1"
+model_id = "cmmhwr26_flame_cai"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 15.48
+  wer = 48.56
+
+[[runs]]
+run_id = "cmmhwr26_nampfiev1995.cmmhwr26_task1"
+model_id = "cmmhwr26_nampfiev1995"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 42.38
+  wer = 87.61
+
+[[runs]]
+run_id = "cmmhwr26_pero_production.cmmhwr26_task1"
+model_id = "cmmhwr26_pero_production"
+dataset_id = "cmmhwr26_task1"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 1, the mean over French, Latin and Spanish"
+
+  [runs.scores]
+  cer = 6.94
+  wer = 24.11
+
+[[runs]]
+run_id = "cmmhwr26_medusa.cmmhwr26_task2"
+model_id = "cmmhwr26_medusa"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 5.01
+  wer = 20.74
+
+[[runs]]
+run_id = "cmmhwr26_pero.cmmhwr26_task2"
+model_id = "cmmhwr26_pero"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 6.58
+  wer = 29.90
+
+[[runs]]
+run_id = "cmmhwr26_swedish_national_archives.cmmhwr26_task2"
+model_id = "cmmhwr26_swedish_national_archives"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 6.83
+  wer = 32.35
+
+[[runs]]
+run_id = "cmmhwr26_prhlt_ts.cmmhwr26_task2"
+model_id = "cmmhwr26_prhlt_ts"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 7.43
+  wer = 34.78
+
+[[runs]]
+run_id = "cmmhwr26_baseline.cmmhwr26_task2"
+model_id = "cmmhwr26_baseline"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 7.92
+  wer = 36.84
+
+[[runs]]
+run_id = "cmmhwr26_familysearch_conformer.cmmhwr26_task2"
+model_id = "cmmhwr26_familysearch_conformer"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 8.50
+  wer = 38.11
+
+[[runs]]
+run_id = "cmmhwr26_teamanannya.cmmhwr26_task2"
+model_id = "cmmhwr26_teamanannya"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 9.56
+  wer = 35.83
+
+[[runs]]
+run_id = "cmmhwr26_teodor_bors.cmmhwr26_task2"
+model_id = "cmmhwr26_teodor_bors"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 9.71
+  wer = 41.04
+
+[[runs]]
+run_id = "cmmhwr26_devansh_gupta.cmmhwr26_task2"
+model_id = "cmmhwr26_devansh_gupta"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 13.08
+  wer = 41.52
+
+[[runs]]
+run_id = "cmmhwr26_flame_cai.cmmhwr26_task2"
+model_id = "cmmhwr26_flame_cai"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 13.74
+  wer = 48.68
+
+[[runs]]
+run_id = "cmmhwr26_pero_production.cmmhwr26_task2"
+model_id = "cmmhwr26_pero_production"
+dataset_id = "cmmhwr26_task2"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 2 (Occitan)"
+
+  [runs.scores]
+  cer = 6.08
+  wer = 29.85
+
+[[runs]]
+run_id = "cmmhwr26_pero.cmmhwr26_task3"
+model_id = "cmmhwr26_pero"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 10.27
+  wer = 52.44
+
+[[runs]]
+run_id = "cmmhwr26_medusa.cmmhwr26_task3"
+model_id = "cmmhwr26_medusa"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 10.79
+  wer = 52.64
+
+[[runs]]
+run_id = "cmmhwr26_swedish_national_archives.cmmhwr26_task3"
+model_id = "cmmhwr26_swedish_national_archives"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 23.39
+  wer = 76.76
+
+[[runs]]
+run_id = "cmmhwr26_familysearch_conformer.cmmhwr26_task3"
+model_id = "cmmhwr26_familysearch_conformer"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 24.04
+  wer = 77.07
+
+[[runs]]
+run_id = "cmmhwr26_baseline.cmmhwr26_task3"
+model_id = "cmmhwr26_baseline"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 25.92
+  wer = 78.98
+
+[[runs]]
+run_id = "cmmhwr26_prhlt_ts_transformer.cmmhwr26_task3"
+model_id = "cmmhwr26_prhlt_ts_transformer"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 25.99
+  wer = 80.86
+
+[[runs]]
+run_id = "cmmhwr26_teamanannya.cmmhwr26_task3"
+model_id = "cmmhwr26_teamanannya"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 27.17
+  wer = 80.36
+
+[[runs]]
+run_id = "cmmhwr26_teodor_bors.cmmhwr26_task3"
+model_id = "cmmhwr26_teodor_bors"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 27.38
+  wer = 80.96
+
+[[runs]]
+run_id = "cmmhwr26_flame_cai.cmmhwr26_task3"
+model_id = "cmmhwr26_flame_cai"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 29.04
+  wer = 82.46
+
+[[runs]]
+run_id = "cmmhwr26_devansh_gupta.cmmhwr26_task3"
+model_id = "cmmhwr26_devansh_gupta"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 33.35
+  wer = 84.16
+
+[[runs]]
+run_id = "cmmhwr26_pero_production.cmmhwr26_task3"
+model_id = "cmmhwr26_pero_production"
+dataset_id = "cmmhwr26_task3"
+split_protocol = "CMMHWR26 competition: trained on its training set, and on other data where the team chose, scored on the test lines of Task 3 (Czech)"
+
+  [runs.scores]
+  cer = 10.11
+  wer = 52.33

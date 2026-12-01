@@ -5,9 +5,10 @@
 #   dataset_name      its name
 #   competition_name  the competition it comes from, with competition_year; both or neither
 #   topic             its subject
-#   data_structure    Cross-section | Time-Series | Panel (spatial panels and multi-level longitudinal data included)
+#   data_structure    Cross-section | Time-Series | Panel (spatial panels and multi-level longitudinal data included) |
+#                     Images (lines or pages of documents, with their text)
 #   geometry          None | Spatial Weights Matrix | Coordinates | Polygons, from the poorest to the richest
-#   response_type     Binary | Multiclass | Ordered | Count | Survival | Continuous
+#   response_type     Binary | Multiclass | Ordered | Count | Survival | Continuous | Text
 #   rows              rows of the data as stored (for a panel, one for each unit and time)
 #   features          columns other than the response and the identifiers
 #   size_mb           size of its Parquet files for Built-in, of the files the user downloads, compressed or not, for Download
@@ -1821,7 +1822,7 @@ licence = "Public Domain (via OpenML)"
 delivery = "Built-in"
 source_url = "https://www.openml.org/d/46979"
 
-# Low-Dimensional Survival Benchmark: the 34 datasets of Burk, Zobolas, Bischl, Bender, Wright and Sonabend (2026),
+# Low-Dimensional Survival Benchmark: the 34 datasets of Burk et al. (2026),
 # each with the outer splits of the benchmark, 3-fold cross-validation repeated 1, 5 or 10 times, by the number of
 # events. The response is time, with status, 1 for an event and 0 for a censored time.
 
@@ -2572,3 +2573,80 @@ source_url = "https://www.openml.org/d/46169"
   [[datasets.references]]
   bibtex_key = "BZBBW...2026a"
   role = "Benchmark"
+
+# ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition (CMMHWR26): the text lines of manuscript
+# pages, each a baseline and a boundary in an ALTO file beside its page image, with the text transcribed under the
+# CATMuS guidelines. One dataset for each of its three tasks, each with its own leaderboard: the competition ranks
+# them apart and gives no score over all three. The download is the competition's training set (Zenodo 18270331,
+# 6,105 MB) and its test set with the transcriptions (Zenodo 19884972, 236 MB), which hold all three tasks; rows are
+# the text lines of the task's test set. CATMuS Medieval is the training data of the baseline, Kraken with the CATMuS
+# Medieval model, and of several entries.
+
+[[datasets]]
+dataset_id = "cmmhwr26_task1"
+dataset_name = "CMMHWR26 Task 1: Multilingual Recognition"
+competition_name = "ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition"
+competition_year = 2026
+topic = "History"
+data_structure = "Images"
+geometry = "None"
+response_type = "Text"
+rows = 4862
+size_mb = 6341.21
+licence = "CC BY 4.0"
+delivery = "Download"
+source_url = "https://zenodo.org/records/19884972"
+
+  [[datasets.references]]
+  bibtex_key = "CK2026a"
+  role = "Competition"
+
+  [[datasets.references]]
+  bibtex_key = "CPVCC...2024a"
+  role = "Other"
+
+[[datasets]]
+dataset_id = "cmmhwr26_task2"
+dataset_name = "CMMHWR26 Task 2: Within the Language Family (Occitan)"
+competition_name = "ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition"
+competition_year = 2026
+topic = "History"
+data_structure = "Images"
+geometry = "None"
+response_type = "Text"
+rows = 904
+size_mb = 6341.21
+licence = "CC BY 4.0"
+delivery = "Download"
+source_url = "https://zenodo.org/records/19884972"
+
+  [[datasets.references]]
+  bibtex_key = "CK2026a"
+  role = "Competition"
+
+  [[datasets.references]]
+  bibtex_key = "CPVCC...2024a"
+  role = "Other"
+
+[[datasets]]
+dataset_id = "cmmhwr26_task3"
+dataset_name = "CMMHWR26 Task 3: Across Language Families (Czech)"
+competition_name = "ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition"
+competition_year = 2026
+topic = "History"
+data_structure = "Images"
+geometry = "None"
+response_type = "Text"
+rows = 1293
+size_mb = 6341.21
+licence = "CC BY 4.0"
+delivery = "Download"
+source_url = "https://zenodo.org/records/19884972"
+
+  [[datasets.references]]
+  bibtex_key = "CK2026a"
+  role = "Competition"
+
+  [[datasets.references]]
+  bibtex_key = "CPVCC...2024a"
+  role = "Other"

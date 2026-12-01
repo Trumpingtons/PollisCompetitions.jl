@@ -52,7 +52,7 @@ end
 
 The dataset `id` whose data are on this computer, as the functions that read and score it need it: its id, the name
 and format its `info.toml` gives, the name of the Dataset Catalog when it gives none, and its response type in the
-Dataset Catalog (Binary, Multiclass, Ordered, Count, Survival or Continuous), which decides how predictions of it are
+Dataset Catalog (Binary, Multiclass, Ordered, Count, Survival, Continuous or Text), which decides how predictions of it are
 scored; `nothing` when the catalogue gives none. For the folder of a dataset of your own (`is_dataset`), its name,
 format and response type. An error when its data are not on this computer, or its `info.toml` gives no format.
 """

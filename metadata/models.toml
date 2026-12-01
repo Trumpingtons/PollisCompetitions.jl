@@ -31,8 +31,8 @@
 #                       Neural networks, Exponential smoothing | Fuzzy time series, Exponential smoothing |
 #                       Fuzzy time series, ARIMA | Self-organising maps, Multivariate adaptive regression splines |
 #                       Self-organising maps, Intervention analysis | Neural networks, Fuzzy logic |
-#                       Statistical methods, Fuzzy logic
-#     Other             Piecewise linear regression | Componentwise boosting
+#                       Statistical methods, Fuzzy logic | Transformers, Recurrent neural networks
+#     Other             Piecewise linear regression | Componentwise boosting | Not described
 #   package           the package that implements it
 #   language          Julia | Python | R | C/C++ | Fortran
 #   julia_package     where the model is in Julia: the registered package that has its estimator, in Julia or bound to
@@ -2880,7 +2880,7 @@ model_name = "Wojtek Kowalczyk A"
 estimator_family = "Statistical"
 estimator_method = "Other statistical method"
 
-# Ortega and 8 coauthors (Universidad de Oviedo): Kohonen maps of demand patterns, with forecasts by multivariate adaptive regression splines
+# Ortega et al. (Universidad de Oviedo): Kohonen maps of demand patterns, with forecasts by multivariate adaptive regression splines
 [[models]]
 model_id = "eunite_ortega"
 model_name = "Francisco Ortega"
@@ -3446,3 +3446,237 @@ language = "R"
   [[models.references]]
   bibtex_key = "BPHS2011a"
   role = "Methodology"
+
+# ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition (CMMHWR26): each team's best submission, by
+# the names of its results page, with its method as the team describes it; a team whose method differs between tasks
+# has a model for each. The organisers' baseline is Kraken with the CATMuS Medieval 1.6 model, with no adaptation.
+
+# Encoder-decoder transformer writing characters, on a VGG-like convolutional backbone, 6 layers of dimension 512;
+# lines refined by a ParseNet layout model trained on the PERO layout dataset; trained also on CATMuS Medieval, TRIDIS
+# and other corpora; prefix search decoding with a beam of 16 (pero-ocr)
+[[models]]
+model_id = "cmmhwr26_pero"
+model_name = "PERO"
+estimator_family = "Neural Network"
+estimator_method = "Transformer"
+package = "pero-ocr"
+language = "Python"
+
+  [[models.references]]
+  bibtex_key = "VSPUJ...2017a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "KH2021a"
+  role = "Methodology"
+
+# PERO's production model, submitted after the deadline: the same pipeline with a larger transformer, an encoder of 12
+# layers of dimension 1024 and a decoder of 10 layers of dimension 768
+[[models]]
+model_id = "cmmhwr26_pero_production"
+model_name = "PERO, production model (after the deadline)"
+estimator_family = "Neural Network"
+estimator_method = "Transformer"
+package = "pero-ocr"
+language = "Python"
+
+  [[models.references]]
+  bibtex_key = "VSPUJ...2017a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "KH2021a"
+  role = "Methodology"
+
+# TrOCR, from a checkpoint trained on historical Swedish, itself from trocr-large-handwritten, with line images of
+# 192 by 1024 pixels and a byte-level vocabulary (the ByT5 tokenizer), fine-tuned on the training set
+[[models]]
+model_id = "cmmhwr26_swedish_national_archives"
+model_name = "Swedish National Archives' AI lab"
+estimator_family = "Foundation Model"
+estimator_method = "Fine-tuned pretrained transformer"
+package = "transformers"
+language = "Python"
+
+  [[models.references]]
+  bibtex_key = "LLCCL...2023a"
+  role = "Methodology"
+
+# MEDUSA 0.1: the Qwen 3.5 vision-language model of 9 billion parameters, fine-tuned with LoRA (Unsloth) for three
+# epochs on Gold and Platinum lines, then three on Platinum lines alone
+[[models]]
+model_id = "cmmhwr26_medusa"
+model_name = "École nationale des chartes (MEDUSA 0.1)"
+estimator_family = "Foundation Model"
+estimator_method = "Fine-tuned pretrained transformer"
+package = "Unsloth"
+language = "Python"
+
+  [[models.references]]
+  bibtex_key = "MHCCC...2026a"
+  role = "Methodology"
+
+# Tasks 1 and 2: a VGG-style convolutional network and three bidirectional LSTM layers of 256 units, trained with CTC,
+# decoded with an 8-gram character language model (SRILM); no external data
+[[models]]
+model_id = "cmmhwr26_prhlt_ts"
+model_name = "PRHLT-tS (Tasks 1 and 2)"
+estimator_family = "Neural Network"
+estimator_method = "Recurrent neural network"
+
+  [[models.references]]
+  bibtex_key = "HS1997a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "GFGS2006a"
+  role = "Methodology"
+
+# Task 3: the same convolutional network with a transformer encoder of 3 layers in place of the LSTM layers, decoded
+# with a 10-gram character language model; no external data
+[[models]]
+model_id = "cmmhwr26_prhlt_ts_transformer"
+model_name = "PRHLT-tS (Task 3)"
+estimator_family = "Neural Network"
+estimator_method = "Transformer"
+
+  [[models.references]]
+  bibtex_key = "VSPUJ...2017a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "GFGS2006a"
+  role = "Methodology"
+
+# Task 1: convolutional and LSTM layers trained with CTC, on lines cleaned of background noise and straightened,
+# with a KenLM n-gram language model of the training transcriptions
+[[models]]
+model_id = "cmmhwr26_familysearch"
+model_name = "FamilySearch & GGateway (Task 1)"
+estimator_family = "Neural Network"
+estimator_method = "Recurrent neural network"
+
+  [[models.references]]
+  bibtex_key = "HS1997a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "GFGS2006a"
+  role = "Methodology"
+
+# Tasks 2 and 3: a ResNet with Conformer blocks and two heads, CTC and a transformer decoder
+[[models]]
+model_id = "cmmhwr26_familysearch_conformer"
+model_name = "FamilySearch & GGateway (Tasks 2 and 3)"
+estimator_family = "Neural Network"
+estimator_method = "Transformer"
+
+  [[models.references]]
+  bibtex_key = "VSPUJ...2017a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "GFGS2006a"
+  role = "Methodology"
+
+# ROVER over three models: five TrOCR models voting, a TrOCR with a vocabulary of its own, and Kraken with CATMuS
+# Medieval
+[[models]]
+model_id = "cmmhwr26_teamanannya"
+model_name = "TeamAnannya"
+estimator_family = "Hybrid"
+estimator_method = "Transformers, Recurrent neural networks"
+
+  [[models.references]]
+  bibtex_key = "Fis1997a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "LLCCL...2023a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "Kie2019a"
+  role = "Methodology"
+
+# The organisers' baseline: Kraken with the CATMuS Medieval 1.6 model, four convolutions and three bidirectional LSTM
+# layers trained with CTC on CATMuS Medieval, decoded greedily, with no adaptation to the tasks
+[[models]]
+model_id = "cmmhwr26_baseline"
+model_name = "Kraken CATMuS Medieval 1.6 (baseline)"
+estimator_family = "Neural Network"
+estimator_method = "Recurrent neural network"
+package = "kraken"
+language = "Python"
+
+  [[models.references]]
+  bibtex_key = "Kie2019a"
+  role = "Software"
+
+  [[models.references]]
+  bibtex_key = "PCVCC...2026a"
+  role = "Software"
+
+  [[models.references]]
+  bibtex_key = "HS1997a"
+  role = "Methodology"
+
+  [[models.references]]
+  bibtex_key = "GFGS2006a"
+  role = "Methodology"
+
+# A ConvNeXt-V2 encoder and a bidirectional Mamba-2 module, trained with CTC
+[[models]]
+model_id = "cmmhwr26_teodor_bors"
+model_name = "Teodor Bors"
+estimator_family = "Neural Network"
+estimator_method = "Other neural network"
+
+  [[models.references]]
+  bibtex_key = "GFGS2006a"
+  role = "Methodology"
+
+# Qianfan-OCR, a vision-language model of 4 billion parameters, fine-tuned on historical documents
+[[models]]
+model_id = "cmmhwr26_qianfan_ocr"
+model_name = "Qianfan-OCR"
+estimator_family = "Foundation Model"
+estimator_method = "Fine-tuned pretrained transformer"
+
+# TrOCR with eight LoRA adapters, one for each language, mixed by a network that predicts the language
+[[models]]
+model_id = "cmmhwr26_studium_ai"
+model_name = "STUDIUM.AI"
+estimator_family = "Foundation Model"
+estimator_method = "Fine-tuned pretrained transformer"
+
+  [[models.references]]
+  bibtex_key = "LLCCL...2023a"
+  role = "Methodology"
+
+# The Qwen 3.5 vision-language model of 0.8 billion parameters, with a LoRA adapter for each language
+[[models]]
+model_id = "cmmhwr26_devansh_gupta"
+model_name = "Devansh Gupta"
+estimator_family = "Foundation Model"
+estimator_method = "Fine-tuned pretrained transformer"
+
+# Kraken's CATMuS Medieval 1.5.0 model, fine-tuned on the training set
+[[models]]
+model_id = "cmmhwr26_flame_cai"
+model_name = "flame_cai (FLAME University)"
+estimator_family = "Neural Network"
+estimator_method = "Recurrent neural network"
+package = "kraken"
+language = "Python"
+
+  [[models.references]]
+  bibtex_key = "Kie2019a"
+  role = "Software"
+
+# A team that gave no description of its method
+[[models]]
+model_id = "cmmhwr26_nampfiev1995"
+model_name = "nampfiev1995"
+estimator_family = "Other"
+estimator_method = "Not described"
